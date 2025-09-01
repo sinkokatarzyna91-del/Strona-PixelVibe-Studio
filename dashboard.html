@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PixelVibe Studio Bot — Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.svg" alt="PixelVibe logo" class="logo" />
+      <h1>PixelVibe Studio Bot — Dashboard</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Strona główna</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Logowanie</h2>
+      <p class="muted">Kliknij poniżej, aby zalogować się przez Discord.</p>
+      <a class="btn primary" href="#">Zaloguj przez Discord</a>
+    </section>
+
+    <section class="card">
+      <h2>Statystyki</h2>
+      <ul class="feature-list">
+        <li>Serwery: <span id="dash-guilds">—</span></li>
+        <li>Użytkownicy: <span id="dash-users">—</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Ustawienia</h2>
+      <p class="muted">Tutaj w przyszłości możesz zarządzać prefixem, rolami i innymi funkcjami bota.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> PixelVibe Studio Bot</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

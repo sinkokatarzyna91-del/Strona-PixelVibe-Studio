@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PixelVibe Studio Bot — Oficjalna strona</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.svg" alt="PixelVibe logo" class="logo" />
+      <div>
+        <h1 id="bot-name">PixelVibe Studio Bot</h1>
+        <p class="muted">Wielofunkcyjny bot Discord</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#features">Funkcje</a>
+      <a href="#commands">Komendy</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="hero-left">
+        <h2 id="hero-title">Witaj na stronie PixelVibe Studio Bot</h2>
+        <p class="muted">Moderacja, muzyka, ekonomia i rozrywka w jednym bocie.</p>
+        <div class="cta">
+          <a id="invite-link" class="btn primary" href="#" target="_blank">Zaproś bota</a>
+          <a id="support-link" class="btn ghost" href="#" target="_blank">Serwer wsparcia</a>
+          <a class="btn ghost" href="dashboard.html">Panel</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="card">
+      <div class="label">Funkcje</div>
+      <ul class="feature-list">
+        <li>Moderacja: warny, mute, ban, logi.</li>
+        <li>Muzyka: odtwarzanie, kolejka.</li>
+        <li>Ekonomia: waluta, sklep, daily rewards.</li>
+        <li>System ról, reakcje, przypomnienia.</li>
+      </ul>
+    </section>
+
+    <section id="commands" class="card">
+      <div class="label">Przykładowe komendy</div>
+      <div class="command-list">
+        <div class="command"><div><strong>!help</strong><div class="muted">Wyświetla pomoc</div></div><div class="tag">Info</div></div>
+        <div class="command"><div><strong>!play</strong><div class="muted">Odtwarza muzykę</div></div><div class="tag">Muzyka</div></div>
+        <div class="command"><div><strong>!ban</strong><div class="muted">Banuje użytkownika</div></div><div class="tag">Moderacja</div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <div class="label">Kontakt</div>
+      <p class="muted">Masz pytania? kontakt@pixelvibe.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> PixelVibe Studio Bot</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
